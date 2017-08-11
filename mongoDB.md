@@ -7,4 +7,5 @@ ailable with this build of mongod. Please specify a different storage engine exp
 licitly, e.g. --storageEngine=mmapv1., terminating  
 原因是安装mongodb时，默认的storageEngine设置不支持Windows 32bit版本，需要切换。  
 mongod --storageEngine=mmapv1 --dbpath [your-path]  
-参考：http://blog.csdn.net/hotdust/article/details/51348731
+参考：http://blog.csdn.net/hotdust/article/details/51348731  
+mongoDB启不来参考：http://www.2cto.com/database/201307/227526.html
